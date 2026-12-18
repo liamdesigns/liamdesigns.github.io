@@ -14,7 +14,7 @@ Allow: /responsive.css
 Allow: /script.js
 
 # Sitemap location
-Sitemap: https://liamdesigns.dev/sitemap.xml
+Sitemap: https://liamdesigns.net/sitemap.xml
 
 # Crawl-delay (optional, helps with server load)
 Crawl-delay: 1

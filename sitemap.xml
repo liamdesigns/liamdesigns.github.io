@@ -6,7 +6,7 @@
     
     <!-- Homepage -->
     <url>
-        <loc>https://liamdesigns.dev/</loc>
+        <loc>https://liamdesigns.net/</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
@@ -14,7 +14,7 @@
     
     <!-- Privacy Policy -->
     <url>
-        <loc>https://liamdesigns.dev/privacy-policy.html</loc>
+        <loc>https://liamdesigns.net/privacy-policy.html</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
@@ -22,42 +22,42 @@
     
     <!-- Main Sections (accessible via anchors) -->
     <url>
-        <loc>https://liamdesigns.dev/#portfolio</loc>
+        <loc>https://liamdesigns.net/#portfolio</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://liamdesigns.dev/#quote</loc>
+        <loc>https://liamdesigns.net/#quote</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://liamdesigns.dev/#process</loc>
+        <loc>https://liamdesigns.net/#process</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://liamdesigns.dev/#about</loc>
+        <loc>https://liamdesigns.net/#about</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://liamdesigns.dev/#faq</loc>
+        <loc>https://liamdesigns.net/#faq</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
-        <loc>https://liamdesigns.dev/#contact</loc>
+        <loc>https://liamdesigns.net/#contact</loc>
         <lastmod>2025-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
